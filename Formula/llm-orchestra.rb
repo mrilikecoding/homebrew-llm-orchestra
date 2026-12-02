@@ -1,8 +1,8 @@
 class LlmOrchestra < Formula
   desc "Multi-agent LLM communication system with ensemble orchestration"
   homepage "https://github.com/mrilikecoding/llm-orc"
-  url "https://github.com/mrilikecoding/llm-orc/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "a0df1891e1b025423e5f27bb6cab428823247b92362b719008b876ff39b49458"
+  url "https://github.com/mrilikecoding/llm-orc/archive/refs/tags/v0.30.0.tar.gz"
+  sha256 "ebce8df3a63ed60d042b902797b7f8ffd3f1f3e2cf9994cf7ad53e5e28537ce3"
   license "MIT"
 
   depends_on "python@3.12"
